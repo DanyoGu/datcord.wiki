@@ -1,5 +1,5 @@
 
-
+```js
 {
   entities: {
     servers: {
@@ -42,4 +42,6 @@
     username: ["Username already taken"],
     email: ["Email already in use"],
   },
-  session
+  session: { currentUserId: 35 }
+}
+```
