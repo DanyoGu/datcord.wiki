@@ -28,7 +28,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/server/new`
   + `ServerForm`
-+ `/chirps/:chirpId`
++ `/servers/:serverId`
   + `ServerShow`
 + `/servers/:serverId/edit`
   + `ServerForm`
