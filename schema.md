@@ -28,7 +28,7 @@
 + `owner_id` references `users`
 + index on `owner_id`
 
-## `membership (joins table)`
+## `membership (user-server joins table)`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -49,3 +49,17 @@
 
 + `server_id` references `servers`  
 + index on `server_id, unique: true`
+
+## `messages`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `channel_id`      | integer   | not null, indexed, foreign key |
+| `author_id`       | integer   | not null, indexed, foreign key |               
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `channel_id` references `channels`
++ `author_id` references `users`    
++ index on `channel_id, unique: true`
++ index on `author_id, unique: true`
