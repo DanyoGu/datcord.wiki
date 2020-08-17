@@ -53,6 +53,7 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `body`            | string    | not null|
 | `channel_id`      | integer   | not null, indexed, foreign key |
 | `author_id`       | integer   | not null, indexed, foreign key |               
 | `created_at`      | datetime  | not null                       |
